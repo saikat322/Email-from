@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+}
+form {
+max-width: 600px;
+border: 1px solid #efebeb;
+margin: 30px auto;
+padding: 20px;
+background-color: #fff;
+ border-radius: 8px;
+ box-shadow: 0 4px 10px  rgb(34, 32, 74);
+}
+ h1{
+    font-size: 25px;
+    text-align: center;
+    color: black;
+ }
+ p{
+   font-size: 14px;
+   text-align: center;
+   color: #504c4c;
+ }
+ h5{
+    margin-bottom: 15px;
+    color: rgb(40, 40, 39);
+ }
+ h4{
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: black;
+ }
+ .form-group{
+    margin-bottom: 15px;
+   
+ }
+ label{
+margin-bottom: 6px;
+display: block;
+font-size: 14px;
+counter-reset: black;
+font-weight: bold;
+ }
+ input,textarea{
+    width: 100%;
+    padding: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+    border-radius: 6px;
+    border: 1px solid rgb(89, 94, 88)
+    
+ }
+ textarea{
+    
+    resize:vertical ;
+ }
+ small{
+    margin-top: 4px;
+    display: block;
+    font-size: 12px;
+    color: rgb(81, 82, 83);
+    line-height: 2.2;
+ }
+ .inline-group{
+    display: flex;
+    gap: 15px;
+ }
+ .inline-group .form-group{
+    flex: 1;
+ }
+ button{
+    padding: 14px;
+    margin: 20px auto;
+    background-color: rgb(20, 192, 43);
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.03s;
+    display: block;
+    width: 100px;
+    font-size: 16px;
+    text-align: center;
+ }
+ button:hover {
+    background-color: rgb(6, 6, 65);
+ }
+    </style>
+    
+</head>
+<body>
+    
+    <h1> Email Sing Up Form</h1>
+    <p>We would love to be in touch with you! Please sing up to receive email from us!</p>
+<form action="">
+
+<h5>please complete all infomation below:</h5>
+<h4>Name</h4>
+
+<div class="inline-group">
+    <div class="form-group">
+
+<input type="text" id="name">
+<small>Mr./Mrs./Ms.</small>
+    </div>
+    
+    <div class="form-group">
+        <input type="text" id="first">
+        <small>First Name</small>
+    </div>
+   
+    <div class="form-group">
+        <input type="text" id="last">
+        <small>Last Name</small>
+
+    </div>
+</div>
+<div class="inline-group">
+<div class="form-group">
+<label for="email">E-mail</label>
+<input type="email" id="email">
+</div>
+<div class="form-group">
+<label for="phone">Phone</label>
+<input type="tel" placeholder="(000) 000-0000" id="phone">
+</div>
+</div>
+<div  class="form-group">
+    <label for="address1">Address</label>
+    <input type="text" id="address1">
+    <small>Street Address</small>
+</div>
+<div class="form-group">
+    <input type="text" id="address2">
+    <small>Street Address Line 2</small>
+</div>
+<div class="inline-group">
+    <div class="form-group">
+        <input type="text" id="city">
+        <small>City</small>
+    </div>
+<div class="form-group">
+<input type="text" id="state">
+<small>State/Provincs</small>
+</div>
+</div>
+<div class="form-group">
+    <input type="text" id="postal">
+    <small>Postal/Zip Code</small>
+</div>
+<div class="form-group">
+<label for="comments">Comments, Questions or Suggestions</label>
+<textarea name="" id="comments" rows="4"></textarea>
+</div>
+<button type="submit">Submit</button>
+</form>
+
+
+
+
+</body>
+</html>
